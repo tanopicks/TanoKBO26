@@ -1,4 +1,4 @@
 window.kboData = {
-  "lastUpdated": "2026-12-23T07:42:44.053Z",
+  "lastUpdated": "2026-12-23T15:13:11.873Z",
   "games": []
 };
